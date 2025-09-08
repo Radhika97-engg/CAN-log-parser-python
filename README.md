@@ -54,7 +54,6 @@ This simulates real-world CAN log parsing workflows used in:
 - Clean modular structure using `parser_module.py`
 - Easy to extend for DBC file parsing or CAN FD logs
 - Can be connected to signal analysis tools (Python Pandas, Matplotlib)
-- Designed to be beginner-friendly and recruiter-facing
 
 ---
 
